@@ -41,6 +41,12 @@ organizações, controle de acesso granular e serviços independentes em Go.
 Plataforma de gestão financeira construída com foco em segurança, clareza operacional e
 uma experiência web moderna.
 
+## Meu prédio no Git City
+
+<a href="https://www.thegitcity.com/dev/marcelo-mo">
+  <img src="https://www.thegitcity.com/api/share-card/marcelo-mo?lang=pt" alt="Meu prédio no Git City" width="600">
+</a>
+
 ## Contato profissional
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Marcelo_Oliveira-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcelo-moreira-de-oliveira-0a8b2b175/)
