@@ -44,7 +44,7 @@ uma experiência web moderna.
 ## Meu prédio no Git City
 
 <a href="https://www.thegitcity.com/dev/marcelo-mo">
-  <img src="https://www.thegitcity.com/api/share-card/marcelo-mo?lang=pt" alt="Meu prédio no Git City" width="600">
+  <img src="https://www.thegitcity.com/api/share-card/marcelo-mo?lang=pt" alt="Meu prédio no Git City" width="100%">
 </a>
 
 ## Contato profissional
